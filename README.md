@@ -13,8 +13,6 @@ Web Development and building modern web applications.
 - 🌱 Improving my frontend development skills
 - 🔨 Building real-world projects
 
-### 🛠️ Technologies & Skills
-
 ## 🛠️ Technologies & Skills
 
 <p align="left">
