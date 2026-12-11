@@ -1,4 +1,37 @@
-## Hi there 👋
+# Hi, I'm Rohit Kumar 👋
+
+### 💻 Frontend Developer | BTech CSE Graduate
+
+Welcome to my GitHub profile!
+
+I am a Computer Science graduate passionate about
+Web Development and building modern web applications.
+
+### 🚀 About Me
+- 🎓 BTech in Computer Science
+- 💻 Learning React.js and JavaScript
+- 🌱 Improving my frontend development skills
+- 🔨 Building real-world projects
+
+### 🛠️ Technologies & Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Git & GitHub
+- MySQL
+
+### 📂 Featured Projects
+
+Coming Soon! Stay Tuned.
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/rht-kr
+
+---
+⭐ Thanks for visiting my profile!
 
 <!--
 **rht-kr/rht-kr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
