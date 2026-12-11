@@ -38,9 +38,33 @@ Web Development and building modern web applications.
 ![GitHub Streak](https://streak-stats.demolab.com/?user=rht-kr&theme=tokyonight)
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rht-kr&layout=compact&theme=tokyonight)
-### 📂 Featured Projects
 
-Coming Soon! Stay Tuned.
+## 🏆 GitHub Trophies
+
+[![Trophies](https://gitshine.com/trophy?username=rht-kr&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/rht-kr)
+
+## 📈 Contribution Graph
+
+![Contribution Graph](https://gitshine.com/graph?username=rht-kr&theme=tokyo-night)
+
+## 🚀 Featured Projects
+
+### 🌟 First Yuwa Platform
+
+An Instagram-inspired Social Media Platform where users can connect and share their moments.
+
+**✨ Key Features**
+- 🔐 User Login & Registration
+- 📸 Photo Upload & Post Sharing
+- ❤️ Like Posts
+- 💬 Comment on Posts
+- 👤 User Profiles
+
+**💻 Technologies:** React.js | Node.js | MySQL
+
+🔗 [View Source Code](https://github.com/rht-kr/yuwa_plateform_project)
+
+**Status:** Developed
 
 ### 📫 Connect With Me
 
