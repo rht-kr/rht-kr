@@ -1,10 +1,20 @@
-# 👨‍💻 ROHIT KUMAR — Full Stack Developer
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B73,100:007BFF&height=220&section=header&text=ROHIT.DEV&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Building%20Digital%20Experiences&descAlignY=55&descSize=20](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:003B73,100:007BFF\&height=220\&section=header\&text=ROHIT.DEV\&fontSize=65\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=Building%20Digital%20Experiences\&descAlignY=55\&descSize=20)" width="100%" /> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B73,100:007BFF&height=220&section=header&text=ROHIT.DEV&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" />
+</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=650\&lines=Hi%2C+I)'m+Rohit+Kumar+%F0%9F%91%8B;Full+Stack+Developer;React.js+%7C+Node.js+%7C+MongoDB;Building+Modern+Web+Applications;Always+Learning+New+Technologies" alt="Typing SVG" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Rohit+Kumar;Full+Stack+Developer;React.js+%7C+Node.js+%7C+MongoDB" />
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=rht-kr&label=PROFILE%20VIEWS&color=007BFF&style=for-the-badge](https://komarev.com/ghpvc/?username=rht-kr\&label=PROFILE%20VIEWS\&color=007BFF\&style=for-the-badge)" />   \<img src="[https://img.shields.io/github/followers/rht-kr?label=Followers&style=for-the-badge&color=007BFF](https://img.shields.io/github/followers/rht-kr?label=Followers\&style=for-the-badge\&color=007BFF)" />   \<img src="[https://img.shields.io/github/stars/rht-kr?label=Total%20Stars&style=for-the-badge&color=007BFF](https://img.shields.io/github/stars/rht-kr?label=Total%20Stars\&style=for-the-badge\&color=007BFF)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,nodejs,express,mongodb,git,github" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rht-kr/rht-kr/output/github-contribution-grid-snake.svg" width="100%" />
+</p>
+
 
 ---
 
