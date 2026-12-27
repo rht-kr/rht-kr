@@ -102,32 +102,131 @@
 
 # 🚀 FEATURED PROJECTS — MY DEVELOPMENT WORK
 
-## 01. 🌌 ROHIT.DEV — PERSONAL PORTFOLIO
+## 01. ✨ RESIZEPHOTO — AI PHOTO, VIDEO & PDF STUDIO *(Flagship Live App)*
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=600&lines=MY+PERSONAL+DEVELOPER+PORTFOLIO;CREATIVE+DESIGN+%7C+MODERN+TECHNOLOGY" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=640&lines=100%25+BROWSER-NATIVE+AI+STUDIO;NO+WATERMARKS+%7C+INSTALLABLE+PWA;LIVE+GEMINI+AI+%7C+HEIC+%7C+PDF+SCANNER" />
 </p>
 
-**About:** A modern developer portfolio showcasing my profile, skills, projects and development journey. Designed with a dark theme and animated visual elements.
+**About:** A fast, privacy-first, installable (PWA) AI studio for photo resizing, exact KB compression, iPhone HEIC-to-JPG conversion, on-device AI background removal, exam/passport photo starter drafts, document scanning to PDF, batch ZIP export, and multi-track video editing — zero watermarks.
 
 **Key Features**
-- Responsive portfolio layout.
-- Animated hero and project sections.
-- Developer profile and skills showcase.
+- Exact 20KB / 50KB / 100KB target compression (JPG, PNG, WEBP, AVIF) & 4-layer local HEIC converter.
+- On-device AI background removal + optional **Gemini Live AI** Command Bar (English & Hinglish) via secure server proxy.
+- Store-ready PWA with offline fallback, PNG icons, QR install page, guides, SEO schema & Google Search Console verification.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,css,vite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,js,vite,css,vercel&theme=dark" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/rht-kr/professional-portfolio">
+  <a href="https://resizephoto-app.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://resizephoto-app.vercel.app/download">
+    <img src="https://img.shields.io/badge/INSTALL%20APP-6366F1?style=for-the-badge&logo=pwa&logoColor=white" />
+  </a>
+  <a href="https://github.com/rht-kr/resize-photo">
     <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-007BFF?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 02. 🌐 YUWA — SOCIAL MEDIA PLATFORM
+## 02. 🚗 DRIVEREADY — UK DRIVING THEORY PRO
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=600&lines=LEARN+ROAD+SIGNS;PRACTICE+500+QUESTIONS;PREPARE+WITH+CONFIDENCE" />
+</p>
+
+**About:** A polished React + Vite learning application for UK car driving theory preparation with mock exams and hazard perception practice.
+
+**Key Features**
+- 500 practice questions across 25 topics with illustrations & explanations.
+- 50-question timed mock exams (57 min) and 14 hazard perception scenarios.
+- Progress dashboard, streaks, local persistence & responsive UI.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,vite,css,vercel&theme=dark" />
+</p>
+
+<p align="center">
+  <a href="https://uk-driving-test-pro.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://github.com/rht-kr/uk-driving-test-pro">
+    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-007BFF?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 03. 🍰 SWEET CRUMBS — FULL-STACK BAKERY STORE
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=600&lines=BAKED+FRESH;SERVED+HAPPY;ONLINE+BAKERY+EXPERIENCE" />
+</p>
+
+**About:** A full-stack online bakery e-commerce store built with React + Vite frontend and Express + MongoDB backend.
+
+**Key Features**
+- Product catalog, cart, checkout & backend order processing.
+- Razorpay payment integration with server-side webhook verification.
+- Customer accounts with email login & MSG91 Phone OTP verification.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,nodejs,express,mongodb&theme=dark" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/rht-kr/sweet-crumbs-bakery">
+    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-007BFF?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 04. 🌌 ROHIT.DEV — PERSONAL PORTFOLIO
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=600&lines=MY+PERSONAL+DEVELOPER+PORTFOLIO;CREATIVE+DESIGN+%7C+MODERN+TECHNOLOGY" />
+</p>
+
+**About:** A modern developer portfolio showcasing my profile, skills, projects and development journey with a dark theme and animated visuals.
+
+**Key Features**
+- Responsive portfolio layout with animated hero & project sections.
+- Live demos & full-stack developer skills showcase.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,css,vite,vercel&theme=dark" />
+</p>
+
+<p align="center">
+  <a href="https://professional-portfolio-one-mauve.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 05. 🎮 ECHO WORLD — INTERACTIVE WEB GAME
+
+**About:** An interactive web game built with React + Vite and deployed live on Vercel.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,vite,vercel&theme=dark" />
+</p>
+
+<p align="center">
+  <a href="https://echo-world-game.vercel.app">
+    <img src="https://img.shields.io/badge/PLAY%20LIVE-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 06. 🌐 YUWA — SOCIAL MEDIA PLATFORM
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=600&lines=CONNECT+PEOPLE;SHARE+MOMENTS;BUILD+A+SOCIAL+COMMUNITY" />
@@ -137,94 +236,14 @@
 
 **Key Features**
 - User registration and JWT authentication.
-- User profiles and social posts.
-- Likes, comments and follow system.
-- Stories and real-time messaging planned.
+- User profiles, social posts, likes, comments & follow system.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,socketio&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" />
 </p>
 
 <p align="center">
   <a href="https://github.com/rht-kr/yuwa_plateform_project">
-    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-007BFF?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 03. 🍰 SWEET CRUMBS — BAKERY WEBSITE
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=600&lines=BAKED+FRESH;SERVED+HAPPY;ONLINE+BAKERY+EXPERIENCE" />
-</p>
-
-**About:** A modern online bakery shopping website where customers can explore bakery products and place orders.
-
-**Key Features**
-- Home, Menu, About and Contact pages.
-- Shopping cart and checkout.
-- Razorpay payment integration.
-- Backend order processing.
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,nodejs,express&theme=dark" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/rht-kr?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-007BFF?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 04. 🧠 MEMORY MATCH MANIA — DELUXE GAME
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=600&lines=TEST+YOUR+MEMORY;FLIP+CARDS;FIND+THE+MATCH" />
-</p>
-
-**About:** An interactive memory card game designed to improve concentration and test memory skills.
-
-**Key Features**
-- Multiple difficulty levels.
-- Interactive 3D card flip effects.
-- Timer and score tracking.
-- Match and wrong-answer animations.
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,css,vite&theme=dark" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/rht-kr?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-007BFF?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 05. 🚗 UK DRIVING TEST PRO
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=700&color=00BFFF&center=true&vCenter=true&width=600&lines=LEARN+ROAD+SIGNS;PRACTICE+DRIVING+QUESTIONS;PREPARE+WITH+CONFIDENCE" />
-</p>
-
-**About:** A driving theory test practice application designed to help learners prepare for the UK driving test.
-
-**Key Features**
-- Practice theory questions.
-- Road-sign learning.
-- Interactive quiz experience.
-- Responsive user interface.
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,vite,css&theme=dark" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/rht-kr/uk-driving-test-pro">
     <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-007BFF?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
